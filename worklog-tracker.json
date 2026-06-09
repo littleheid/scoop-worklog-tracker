@@ -1,0 +1,22 @@
+{
+  "version": "0.2.1",
+  "description": "Personal local worklog tracker with tags, i18n, and ECharts insights",
+  "homepage": "https://github.com/littleheid/worklog-tracker",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/littleheid/worklog-tracker/releases/download/v0.2.1/worklog-tracker_0.2.1_windows_amd64.exe",
+      "hash": "sha256:36cff431b9d898f8f424ce53d160cd8e0e448bbf0c9818f5d1f3cceb96b19897"
+    },
+    "arm64": {
+      "url": "https://github.com/littleheid/worklog-tracker/releases/download/v0.2.1/worklog-tracker_0.2.1_windows_arm64.exe",
+      "hash": "sha256:ed1b837b4c9b48df6d76512098904533264555231a70ceb7319216c416d1cd03"
+    }
+  },
+  "bin": "worklog-tracker.exe",
+  "installer": {
+    "script": [
+      "Rename-Item \"$dir\\worklog-tracker_$version_windows_*.exe\" \"$dir\\worklog-tracker.exe\""
+    ]
+  }
+}
